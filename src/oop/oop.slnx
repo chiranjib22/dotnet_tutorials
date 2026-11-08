@@ -1,8 +1,13 @@
 <Solution>
+  <Project Path="Abstraction/Abstraction.csproj" Id="ccfcb4db-25c0-428d-a332-f4efd6b9d1e9" />
   <Project Path="AccessSpecifiers/AccessSpecifiers.csproj" Id="7c8115d0-cd60-40ba-ba9f-31961c112f86" />
+  <Project Path="ApplicationDevelopment/ApplicationDevelopment.csproj" Id="bf466335-7812-423d-9c54-1eb86a7515e1" />
   <Project Path="AssemblyOne/AssemblyOne.csproj" Id="30413698-2625-4a14-8884-856fc42cef8b" />
   <Project Path="ClassesandObjects/ClassesandObjects.csproj" />
   <Project Path="Constructors/Constructors.csproj" Id="c37eb5a1-f3ce-4d03-9ab2-a4cfe5c6c1e1" />
   <Project Path="Destructor/Destructor.csproj" Id="8105f936-5bcf-4166-9724-d78546a4c4c8" />
+  <Project Path="Encapsulation/Encapsulation.csproj" Id="22268609-d4ec-4195-8453-3a88fd1f6ea4" />
   <Project Path="GarbageCollectionsDemo/GarbageCollectionsDemo.csproj" Id="fef2d0a3-57b1-4f2c-806c-d67d9e96980d" />
+  <Project Path="InheritanceDemo/InheritanceDemo.csproj" Id="3627b442-4f2f-4a9c-ad50-72717fac1bd1" />
+  <Project Path="TypesOfInheritance/TypesOfInheritance.csproj" Id="94bfbfeb-cf1d-43e2-8f4e-8d161b080923" />
 </Solution>
