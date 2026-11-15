@@ -1,13 +1,17 @@
 <Solution>
-  <Project Path="Abstraction/Abstraction.csproj" Id="ccfcb4db-25c0-428d-a332-f4efd6b9d1e9" />
-  <Project Path="AccessSpecifiers/AccessSpecifiers.csproj" Id="7c8115d0-cd60-40ba-ba9f-31961c112f86" />
-  <Project Path="ApplicationDevelopment/ApplicationDevelopment.csproj" Id="bf466335-7812-423d-9c54-1eb86a7515e1" />
-  <Project Path="AssemblyOne/AssemblyOne.csproj" Id="30413698-2625-4a14-8884-856fc42cef8b" />
-  <Project Path="ClassesandObjects/ClassesandObjects.csproj" />
-  <Project Path="Constructors/Constructors.csproj" Id="c37eb5a1-f3ce-4d03-9ab2-a4cfe5c6c1e1" />
-  <Project Path="Destructor/Destructor.csproj" Id="8105f936-5bcf-4166-9724-d78546a4c4c8" />
-  <Project Path="Encapsulation/Encapsulation.csproj" Id="22268609-d4ec-4195-8453-3a88fd1f6ea4" />
-  <Project Path="GarbageCollectionsDemo/GarbageCollectionsDemo.csproj" Id="fef2d0a3-57b1-4f2c-806c-d67d9e96980d" />
-  <Project Path="InheritanceDemo/InheritanceDemo.csproj" Id="3627b442-4f2f-4a9c-ad50-72717fac1bd1" />
-  <Project Path="TypesOfInheritance/TypesOfInheritance.csproj" Id="94bfbfeb-cf1d-43e2-8f4e-8d161b080923" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/Abstract/Abstract.csproj" Id="569db950-55aa-485d-99f4-846c3716ec9c" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/Abstraction/Abstraction.csproj" Id="ccfcb4db-25c0-428d-a332-f4efd6b9d1e9" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/AccessSpecifiers/AccessSpecifiers.csproj" Id="7c8115d0-cd60-40ba-ba9f-31961c112f86" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/ApplicationDevelopment/ApplicationDevelopment.csproj" Id="bf466335-7812-423d-9c54-1eb86a7515e1" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/ApplicationDevelopmentAbstract/ApplicationDevelopmentAbstract.csproj" Id="59b66420-596f-4849-a296-7e77cdc94665" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/AssemblyOne/AssemblyOne.csproj" Id="30413698-2625-4a14-8884-856fc42cef8b" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/ClassesandObjects/ClassesandObjects.csproj" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/Constructors/Constructors.csproj" Id="c37eb5a1-f3ce-4d03-9ab2-a4cfe5c6c1e1" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/Destructor/Destructor.csproj" Id="8105f936-5bcf-4166-9724-d78546a4c4c8" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/Encapsulation/Encapsulation.csproj" Id="22268609-d4ec-4195-8453-3a88fd1f6ea4" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/GarbageCollectionsDemo/GarbageCollectionsDemo.csproj" Id="fef2d0a3-57b1-4f2c-806c-d67d9e96980d" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/InheritanceDemo/InheritanceDemo.csproj" Id="3627b442-4f2f-4a9c-ad50-72717fac1bd1" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/Interfaces/Interfaces.csproj" Id="01c3549a-f47f-4e14-ad18-77ead864f671" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/IsA-HasA-relationship/IsA-HasA-relationship.csproj" Id="f9205dfa-4d72-44df-b3f3-947618b3b370" />
+  <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/TypesOfInheritance/TypesOfInheritance.csproj" Id="94bfbfeb-cf1d-43e2-8f4e-8d161b080923" />
 </Solution>
