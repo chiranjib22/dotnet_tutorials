@@ -5,6 +5,7 @@
   <Project Path="ApplicationDevelopment/ApplicationDevelopment.csproj" />
   <Project Path="ApplicationDevelopmentAbstract/ApplicationDevelopmentAbstract.csproj" />
   <Project Path="ApplicationDevelopmentInterface/ApplicationDevelopmentInterface.csproj" Id="1e892d44-c455-446f-ae22-dd2ead03f049" />
+  <Project Path="ApplicationOfMultipleInheritance/ApplicationOfMultipleInheritance.csproj" Id="426c2947-6341-438c-a2eb-45246658e6b0" />
   <Project Path="AssemblyOne/AssemblyOne.csproj" />
   <Project Path="ClassesandObjects/ClassesandObjects.csproj" />
   <Project Path="Constructors/Constructors.csproj" />
