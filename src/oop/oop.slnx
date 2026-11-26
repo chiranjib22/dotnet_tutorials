@@ -14,4 +14,5 @@
   <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/Interfaces/Interfaces.csproj" Id="01c3549a-f47f-4e14-ad18-77ead864f671" />
   <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/IsA-HasA-relationship/IsA-HasA-relationship.csproj" Id="f9205dfa-4d72-44df-b3f3-947618b3b370" />
   <Project Path="../../../../../../Desktop/dotnet_tutorials/src/oop/TypesOfInheritance/TypesOfInheritance.csproj" Id="94bfbfeb-cf1d-43e2-8f4e-8d161b080923" />
+  <Project Path="MultipleInheritance/MultipleInheritance.csproj" Id="ef3eefe1-fe84-49a6-b130-73a8e7d9a27d" />
 </Solution>
