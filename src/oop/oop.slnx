@@ -15,5 +15,6 @@
   <Project Path="InheritanceDemo/InheritanceDemo.csproj" />
   <Project Path="Interfaces/Interfaces.csproj" />
   <Project Path="IsA-HasA-relationship/IsA-HasA-relationship.csproj" />
+  <Project Path="MethodOverloading/MethodOverloading.csproj" />
   <Project Path="TypesOfInheritance/TypesOfInheritance.csproj" />
 </Solution>
