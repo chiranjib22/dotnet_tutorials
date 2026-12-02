@@ -16,5 +16,6 @@
   <Project Path="Interfaces/Interfaces.csproj" />
   <Project Path="IsA-HasA-relationship/IsA-HasA-relationship.csproj" />
   <Project Path="MethodOverloading/MethodOverloading.csproj" />
+  <Project Path="MethodOverriding/MethodOverriding.csproj" Id="bd3c0617-8d52-44d3-b110-f9bfa4adabd0" />
   <Project Path="TypesOfInheritance/TypesOfInheritance.csproj" />
 </Solution>
