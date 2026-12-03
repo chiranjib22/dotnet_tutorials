@@ -15,6 +15,7 @@
   <Project Path="InheritanceDemo/InheritanceDemo.csproj" />
   <Project Path="Interfaces/Interfaces.csproj" />
   <Project Path="IsA-HasA-relationship/IsA-HasA-relationship.csproj" />
+  <Project Path="MethodHiding/MethodHiding.csproj" Id="b5c59693-00cc-46db-bed3-9f0ee5182b95" />
   <Project Path="MethodOverloading/MethodOverloading.csproj" />
   <Project Path="MethodOverriding/MethodOverriding.csproj" Id="a0de64ad-12ee-4715-aa3f-4d04eb41430c" />
   <Project Path="OperatorOverloading/OperatorOverloading.csproj" Id="e93da37d-44a5-4453-8544-0f861da2d185" />
