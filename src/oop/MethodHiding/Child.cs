@@ -6,9 +6,12 @@ namespace MethodHiding
 {
     public class Child : Parent
     {
-        // Merhod overriding
+        // Method overriding
         public override void Show()
         {
+            Parent parent = new Parent();
+            parent.Show(); // Call the base class method. Approach 1
+            base.Display(); // Call the base class method . Approach 2
             Console.WriteLine("Child class show method");
         }
 
