@@ -19,5 +19,6 @@
   <Project Path="MethodOverloading/MethodOverloading.csproj" />
   <Project Path="MethodOverriding/MethodOverriding.csproj" Id="a0de64ad-12ee-4715-aa3f-4d04eb41430c" />
   <Project Path="OperatorOverloading/OperatorOverloading.csproj" Id="e93da37d-44a5-4453-8544-0f861da2d185" />
+  <Project Path="Partial-classes-partial-methods/Partial-classes-partial-methods.csproj" Id="2146dd01-5cbc-4997-9209-6fdc6ef0c67e" />
   <Project Path="TypesOfInheritance/TypesOfInheritance.csproj" />
 </Solution>
