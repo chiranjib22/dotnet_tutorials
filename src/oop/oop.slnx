@@ -11,6 +11,7 @@
   <Project Path="Constructors/Constructors.csproj" />
   <Project Path="Destructor/Destructor.csproj" />
   <Project Path="Encapsulation/Encapsulation.csproj" />
+  <Project Path="ExtensionMethod/ExtensionMethod.csproj" Id="f46aab65-e517-4d2e-a07e-dab4cb78b5f7" />
   <Project Path="GarbageCollectionsDemo/GarbageCollectionsDemo.csproj" />
   <Project Path="InheritanceDemo/InheritanceDemo.csproj" />
   <Project Path="Interfaces/Interfaces.csproj" />
