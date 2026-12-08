@@ -22,4 +22,9 @@ LaserJet laserJet = new LaserJet();
 laserJet.Display();
 laserJet.Print();
 
-InkJet inkJet = new 
+InkJet inkJet = new InkJet();
+inkJet.Display();
+inkJet.Print();
+
+Class1 obj1 = new Class3();
+obj1.Method1();
