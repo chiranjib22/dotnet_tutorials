@@ -55,6 +55,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckedAndUncheckedKeyword"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoxingandUnBoxing", "BoxingandUnBoxing\BoxingandUnBoxing.csproj", "{ABB4ECF2-D1DE-4443-83B4-D261ED0057A0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StaticClass", "StaticClass\StaticClass.csproj", "{4FD04346-AC54-4182-A202-B40576CCAEAD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -165,6 +167,10 @@ Global
 		{ABB4ECF2-D1DE-4443-83B4-D261ED0057A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ABB4ECF2-D1DE-4443-83B4-D261ED0057A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{ABB4ECF2-D1DE-4443-83B4-D261ED0057A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FD04346-AC54-4182-A202-B40576CCAEAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FD04346-AC54-4182-A202-B40576CCAEAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FD04346-AC54-4182-A202-B40576CCAEAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FD04346-AC54-4182-A202-B40576CCAEAD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
