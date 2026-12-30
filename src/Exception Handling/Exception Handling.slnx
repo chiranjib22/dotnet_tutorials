@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="Exception Handling/Exception Handling.csproj" />
+  <Project Path="CustomException/CustomException.csproj" />
+  <Project Path="Exception/Exception.csproj" />
+  <Project Path="InnerException/InnerException.csproj" />
 </Solution>
