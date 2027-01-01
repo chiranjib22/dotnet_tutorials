@@ -2,4 +2,5 @@
   <Project Path="DelegateApplication1/DelegateApplication1.csproj" Id="3759555b-6751-46ce-a979-f328898c1f6f" />
   <Project Path="DelegateApplication2/DelegateApplication2.csproj" Id="9dcf3c63-8a98-412d-be4c-fe7ddb48d5db" />
   <Project Path="DelegatesDemo/DelegatesDemo.csproj" />
+  <Project Path="GenericDelegate/GenericDelegate.csproj" Id="b5470d00-5b74-407a-8823-584843686689" />
 </Solution>
