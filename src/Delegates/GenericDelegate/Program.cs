@@ -9,13 +9,17 @@
 
 using GenericDelegate;
 
-AddNumberHandler addNumberHandler = new AddNumberHandler(Calculation.addNumbers);
+//AddNumberHandler addNumberHandler = new AddNumberHandler(Calculation.addNumbers);
+Func<double,double,double,double> addNumberHandler = new Func<double, double, double, double>(Calculation.addNumbers);
 double result = addNumberHandler.Invoke(10, 20, 30);
 Console.WriteLine(result);
 
-AddNumber2Handler addNumber2Handler = new AddNumber2Handler(Calculation.addNumbers2);
+//AddNumber2Handler addNumber2Handler = new AddNumber2Handler(Calculation.addNumbers2);
+Action<double, double, double> addNumber2Handler = new Action<double, double, double>(Calculation.addNumbers2);
 addNumber2Handler.Invoke(10, 20, 30);
 
-CheckLengthHandler checkLengthHandler = new CheckLengthHandler(Calculation.CheckLength);
+//CheckLengthHandler checkLengthHandler = new CheckLengthHandler(Calculation.CheckLength);
+//Predicate<string> checkLengthHandler = new Predicate<string>(Calculation.CheckLength);
+Predicate<string> checkLengthHandler = new Predicate<string>(x => x.Length > 5);
 bool isLengthValid = checkLengthHandler.Invoke("Chiranjib");
 Console.WriteLine(isLengthValid);

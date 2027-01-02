@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="../Delegates/GenericDelegate/GenericDelegate.csproj" />
   <Project Path="Delegates/Delegates.csproj" />
   <Project Path="DelegatesExample/DelegatesExample.csproj" />
   <Project Path="MulticastDelegate/MulticastDelegate.csproj" Id="2d09bc13-e610-4723-9970-60e398f24d8a" />
